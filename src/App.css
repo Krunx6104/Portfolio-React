@@ -1,0 +1,179 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* App */
+.app {
+  background-color: #0b0b4b;
+  color: white;
+}
+.navbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 20px 30px;
+  border-bottom: 1px solid #619dfd;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 40px;
+  font-family: math;
+  text-shadow:
+      0 0 8px rgba(59, 130, 246, 0.6),
+      0 0 16px rgba(59, 130, 246, 0.4);
+  
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+
+  position: absolute;
+  left: 85%;
+  transform: translateX(-50%);
+}
+.nav-links li {
+  cursor: pointer;
+  color: #cbd5f5;
+  justify-content: center;
+
+}
+
+.nav-links li:hover {
+  color: white;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero span {
+  color: #3b82f6;
+}
+
+.hero p {
+  margin: 20px auto;
+  max-width: 600px;
+  color: #94a3b8;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.primary {
+  background: #3b82f6;
+  border: none;
+  padding: 12px 24px;
+  color: white;
+  border-radius: 6px;
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid #64748b;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 6px;
+}
+
+/* Skills */
+.skills {
+  padding: 80px 60px;
+  background: #020617;
+}
+
+.skill-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.card h3 {
+  color: #3b82f6;
+  margin-bottom: 10px;
+}
+
+/* Projects */
+.projects {
+  padding: 80px 60px;
+}
+
+.project-cards {
+  display: grid;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.project {
+  border: 1px solid #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.tags span {
+  display: inline-block;
+  background: #020617;
+  padding: 5px 10px;
+  margin-right: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Contact */
+.contact {
+  padding: 80px 20px;
+  background: #020617;
+  text-align: center;
+}
+
+.contact-form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  color: white;
+}
+
+.contact-form button {
+  background: #3b82f6;
+  border: none;
+  padding: 12px;
+  color: white;
+  border-radius: 6px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #1e293b;
+  color: #94a3b8;
+}
